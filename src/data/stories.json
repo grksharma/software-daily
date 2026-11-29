@@ -1,5 +1,84 @@
 [
   {
+    "id": 868,
+    "source": "Cloudflare",
+    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
+    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
+    "tag": "Security",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Nov 20, 2026",
+    "publishedAt": "2026-11-20T20:24:38.000Z",
+    "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 869,
+    "source": "Cloudflare",
+    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
+    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Nov 20, 2026",
+    "publishedAt": "2026-11-20T20:00:45.000Z",
+    "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
+    "details": []
+  },
+  {
+    "id": 870,
+    "source": "Vercel",
+    "title": "Vercel completes ISO/IEC 42001:2023 certification",
+    "summary": "Vercel has completed its ISO/IEC 42001:2023 certification, meeting the international standard for AI management systems.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Nov 20, 2026",
+    "publishedAt": "2026-11-20T05:00:00.000Z",
+    "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+    "details": []
+  },
+  {
+    "id": 871,
+    "source": "Cloudflare",
+    "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
+    "summary": "Spend Management adds opt-in spending caps for Cloudflare Workers and Durable Objects, and more products soon. Here is how we built the metering pipeline that turns usage into runtime decisions.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 13, 2026",
+    "publishedAt": "2026-11-13T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/spend-management/",
+    "details": []
+  },
+  {
+    "id": 872,
+    "source": "Vercel",
+    "title": "Decision models take 26% of requests; Anthropic now wins new teams 2:1",
+    "summary": "Every month, AI Gateway routes more than 100 trillion tokens between production applications and AI labs. That traffic gives us a view of what AI usage looks like in today’s enterprise and startup landscape across language, decision, voice, image, and video models. We publish it here monthly. See the Production Index…",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "purple",
+    "published": "Nov 9, 2026",
+    "publishedAt": "2026-11-09T05:00:00.000Z",
+    "url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
+    "details": []
+  },
+  {
+    "id": 873,
+    "source": "Cloudflare",
+    "title": "Agents aren’t humans (but they kinda are)",
+    "summary": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Nov 5, 2026",
+    "publishedAt": "2026-11-05T17:03:04.000Z",
+    "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
+    "details": []
+  },
+  {
     "id": 862,
     "source": "Cloudflare",
     "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-11-20T01:58:29.000Z",
     "url": "https://blog.cloudflare.com/nginx2root/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 863,
@@ -24,7 +103,8 @@
     "published": "Nov 12, 2026",
     "publishedAt": "2026-11-12T22:54:52.000Z",
     "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 864,
@@ -37,7 +117,8 @@
     "published": "Nov 11, 2026",
     "publishedAt": "2026-11-11T14:24:46.000Z",
     "url": "https://blog.cloudflare.com/choosing-quepaxa/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 865,
@@ -50,7 +131,8 @@
     "published": "Nov 10, 2026",
     "publishedAt": "2026-11-10T17:08:06.000Z",
     "url": "https://eng.lyft.com/hiring-junior-engineers-1edc53e0fd5f",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 866,
@@ -63,7 +145,8 @@
     "published": "Nov 9, 2026",
     "publishedAt": "2026-11-09T17:01:02.000Z",
     "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 867,
@@ -76,7 +159,8 @@
     "published": "Nov 9, 2026",
     "publishedAt": "2026-11-09T13:00:00.000Z",
     "url": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 856,
@@ -467,90 +551,6 @@
     "published": "Nov 5, 2026",
     "publishedAt": "2026-11-05T14:00:00.000Z",
     "url": "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 836,
-    "source": "Vercel",
-    "title": "Introducing Vercel Schedules",
-    "summary": "Cron jobs are useful for work that needs to happen regularly. You can use them to do things such as back up your database on a schedule, or keep data in sync between two systems.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 4, 2026",
-    "publishedAt": "2026-11-04T13:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-vercel-schedules",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 837,
-    "source": "Cloudflare",
-    "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-    "summary": "Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 3, 2026",
-    "publishedAt": "2026-11-03T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/zero-wire/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 826,
-    "source": "Cloudflare",
-    "title": "Kitesurf is now open source",
-    "summary": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 13, 2026",
-    "publishedAt": "2026-11-13T20:20:21.000Z",
-    "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 827,
-    "source": "Cloudflare",
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 13, 2026",
-    "publishedAt": "2026-11-13T19:26:07.000Z",
-    "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 828,
-    "source": "Vercel",
-    "title": "Workflow SDK 5: built for production",
-    "summary": "When we first launched Workflow SDK, the goal was simple: write regular async JavaScript, and let the SDK keep it running through crashes, deployments, and long waits.",
-    "tag": "Architecture",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 12, 2026",
-    "publishedAt": "2026-11-12T13:00:00.000Z",
-    "url": "https://vercel.com/blog/workflow-sdk-5",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 829,
-    "source": "Cloudflare",
-    "title": "The post-quantum future of web privacy",
-    "summary": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 6, 2026",
-    "publishedAt": "2026-11-06T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/vole-mole/",
     "details": [],
     "featured": false
   }
