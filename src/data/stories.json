@@ -1,5 +1,84 @@
 [
   {
+    "id": 874,
+    "source": "GitHub Engineering",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Nov 30, 2026",
+    "publishedAt": "2026-11-30T17:30:00.000Z",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 875,
+    "source": "Netflix",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Nov 30, 2026",
+    "publishedAt": "2026-11-30T17:01:05.000Z",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "details": []
+  },
+  {
+    "id": 876,
+    "source": "GitHub Engineering",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
+    "tag": "Security",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Nov 30, 2026",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "details": []
+  },
+  {
+    "id": 877,
+    "source": "Cloudflare",
+    "title": "Kitesurf is now open source",
+    "summary": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 13, 2026",
+    "publishedAt": "2026-11-13T20:20:21.000Z",
+    "url": "https://blog.cloudflare.com/kitesurf-open-source/",
+    "details": []
+  },
+  {
+    "id": 878,
+    "source": "Cloudflare",
+    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
+    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Nov 13, 2026",
+    "publishedAt": "2026-11-13T19:26:07.000Z",
+    "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
+    "details": []
+  },
+  {
+    "id": 879,
+    "source": "Vercel",
+    "title": "Workflow SDK 5: built for production",
+    "summary": "When we first launched Workflow SDK, the goal was simple: write regular async JavaScript, and let the SDK keep it running through crashes, deployments, and long waits.",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 12, 2026",
+    "publishedAt": "2026-11-12T13:00:00.000Z",
+    "url": "https://vercel.com/blog/workflow-sdk-5",
+    "details": []
+  },
+  {
     "id": 868,
     "source": "Cloudflare",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-11-20T20:24:38.000Z",
     "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 869,
@@ -24,7 +103,8 @@
     "published": "Nov 20, 2026",
     "publishedAt": "2026-11-20T20:00:45.000Z",
     "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 870,
@@ -37,7 +117,8 @@
     "published": "Nov 20, 2026",
     "publishedAt": "2026-11-20T05:00:00.000Z",
     "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 871,
@@ -50,7 +131,8 @@
     "published": "Nov 13, 2026",
     "publishedAt": "2026-11-13T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/spend-management/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 872,
@@ -63,7 +145,8 @@
     "published": "Nov 9, 2026",
     "publishedAt": "2026-11-09T05:00:00.000Z",
     "url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 873,
@@ -76,7 +159,8 @@
     "published": "Nov 5, 2026",
     "publishedAt": "2026-11-05T17:03:04.000Z",
     "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 862,
@@ -467,90 +551,6 @@
     "published": "Nov 3, 2026",
     "publishedAt": "2026-11-03T04:00:00.000Z",
     "url": "https://vercel.com/blog/how-mercor-ships-internal-apps-and-billions-of-production-tokens-on-one-platform",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 842,
-    "source": "Vercel",
-    "title": "How OpenEvidence scales medical search for 650K doctors",
-    "summary": "Absorbs traffic spikes without additional capacity provisioning",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 3, 2026",
-    "publishedAt": "2026-11-03T00:00:00.000Z",
-    "url": "https://vercel.com/blog/how-openevidence-scales-medical-search-for-doctors",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 843,
-    "source": "Cloudflare",
-    "title": "How we halved DNS build delay and cut memory use by 85%",
-    "summary": "Zone setting changes used to rebuild entire DNS zones, even ones with tens of millions of records. Here is how we built a planner that picks the smallest safe build, cutting full builds by 40%, peak memory by 85%, and halving build delay.",
-    "tag": "Infrastructure",
-    "time": "4 min read",
-    "accent": "emerald",
-    "published": "Nov 2, 2026",
-    "publishedAt": "2026-11-02T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 832,
-    "source": "Cloudflare",
-    "title": "Probing DNS at Cloudflare",
-    "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 833,
-    "source": "Vercel",
-    "title": "Introducing Audited ZDR on AI Gateway",
-    "summary": "AI is now used in every part of a business, and as a result, companies send source code, customer records, and regulated data through inference providers.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T05:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 834,
-    "source": "GitHub Engineering",
-    "title": "Beyond code generation: A developer’s guide to agentic engineering",
-    "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 6, 2026",
-    "publishedAt": "2026-11-06T22:15:59.000Z",
-    "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 835,
-    "source": "Dropbox",
-    "title": "How AI-assisted development helped us build the new Dropbox experience",
-    "summary": "From sharing features across web and desktop to testing the details customers depend on, this is how AI-assisted development helped our engineers deliver the updated Dropbox experience.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 5, 2026",
-    "publishedAt": "2026-11-05T14:00:00.000Z",
-    "url": "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
     "details": [],
     "featured": false
   }
