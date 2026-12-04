@@ -1,5 +1,84 @@
 [
   {
+    "id": 892,
+    "source": "Cloudflare",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T12:13:29.000Z",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 893,
+    "source": "Vercel",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+    "details": []
+  },
+  {
+    "id": 894,
+    "source": "Vercel",
+    "title": "AI SDK 7.1",
+    "summary": "AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process…",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "purple",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "url": "https://vercel.com/blog/ai-sdk-7-1",
+    "details": []
+  },
+  {
+    "id": 895,
+    "source": "Cloudflare",
+    "title": "Introducing Search for Agents",
+    "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 25, 2026",
+    "publishedAt": "2026-11-25T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/search-for-agents/",
+    "details": []
+  },
+  {
+    "id": 896,
+    "source": "Vercel",
+    "title": "How Cozey turns its operators into software builders on Vercel",
+    "summary": "Employees outside engineering, including warehouse, finance, and support staff, are now building applications and deploying them to Vercel",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 25, 2026",
+    "publishedAt": "2026-11-25T05:00:00.000Z",
+    "url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+    "details": []
+  },
+  {
+    "id": 897,
+    "source": "Netflix",
+    "title": "Engineering AI Discover",
+    "summary": "The challenges and decisions behind AI Discover’s intelligence layer",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Nov 17, 2026",
+    "publishedAt": "2026-11-17T17:01:02.000Z",
+    "url": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38",
+    "details": []
+  },
+  {
     "id": 886,
     "source": "Cloudflare",
     "title": "Varlock is joining Cloudflare",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-02T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 887,
@@ -24,7 +103,8 @@
     "published": "Nov 23, 2026",
     "publishedAt": "2026-11-23T05:00:00.000Z",
     "url": "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 888,
@@ -37,7 +117,8 @@
     "published": "Nov 23, 2026",
     "publishedAt": "2026-11-23T05:00:00.000Z",
     "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 889,
@@ -50,7 +131,8 @@
     "published": "Nov 16, 2026",
     "publishedAt": "2026-11-16T05:00:00.000Z",
     "url": "https://vercel.com/blog/agent-evals",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 890,
@@ -63,7 +145,8 @@
     "published": "Nov 9, 2026",
     "publishedAt": "2026-11-09T17:53:35.000Z",
     "url": "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 891,
@@ -76,7 +159,8 @@
     "published": "Nov 4, 2026",
     "publishedAt": "2026-11-04T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 880,
@@ -467,90 +551,6 @@
     "published": "Nov 18, 2026",
     "publishedAt": "2026-11-18T22:00:00.000Z",
     "url": "https://blog.cloudflare.com/open-clairic/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 860,
-    "source": "Vercel",
-    "title": "Introducing Vercel Board",
-    "summary": "Software development is moving from individual agents completing tasks to teams of agents working on more complex projects.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T08:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-vercel-board",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 861,
-    "source": "Lyft",
-    "title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
-    "summary": "Lyft processes billions in payments annually, and that volume continues to grow. Agentic coding has drastically accelerated feature development, but it raises the stakes for the one phase that cannot be rushed: ensuring the highest standards of reliability and correctness in critical payment systems.",
-    "tag": "Engineering",
-    "time": "4 min read",
-    "accent": "cyan",
-    "published": "Nov 10, 2026",
-    "publishedAt": "2026-11-10T20:55:40.000Z",
-    "url": "https://eng.lyft.com/beyond-test-cards-a-fake-payment-provider-for-testing-at-scale-c69dddadb115",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 850,
-    "source": "GitHub Engineering",
-    "title": "How to choose the next safe step in application modernization",
-    "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 25, 2026",
-    "publishedAt": "2026-11-25T15:00:00.000Z",
-    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 851,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-    "summary": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T14:52:10.000Z",
-    "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 852,
-    "source": "Vercel",
-    "title": "Introducing Vercel X",
-    "summary": "Today we’re launching Vercel X , a six-week accelerator for AI founders at the idea and pre-seed stages.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "url": "https://vercel.com/blog/vercel-x",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 853,
-    "source": "Cloudflare",
-    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-    "summary": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 17, 2026",
-    "publishedAt": "2026-11-17T20:24:27.000Z",
-    "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
     "details": [],
     "featured": false
   }
