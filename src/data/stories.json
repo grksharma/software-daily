@@ -1,5 +1,84 @@
 [
   {
+    "id": 910,
+    "source": "Netflix",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "summary": "The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the…",
+    "tag": "Architecture",
+    "time": "4 min read",
+    "accent": "cyan",
+    "published": "Dec 7, 2026",
+    "publishedAt": "2026-12-07T17:01:02.000Z",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 911,
+    "source": "Cloudflare",
+    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Nov 20, 2026",
+    "publishedAt": "2026-11-20T01:58:29.000Z",
+    "url": "https://blog.cloudflare.com/nginx2root/",
+    "details": []
+  },
+  {
+    "id": 912,
+    "source": "Cloudflare",
+    "title": "Choosing QuePaxa, an unusual consensus algorithm",
+    "summary": "Cloudflare is building an experimental consensus service using a never-before-deployed consensus algorithm, QuePaxa. In this post we explain how QuePaxa works and why we chose it.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Nov 11, 2026",
+    "publishedAt": "2026-11-11T14:24:46.000Z",
+    "url": "https://blog.cloudflare.com/choosing-quepaxa/",
+    "details": []
+  },
+  {
+    "id": 913,
+    "source": "Lyft",
+    "title": "Hiring Junior Engineers",
+    "summary": "Several people have asked me what the qualifications are for junior software engineers to be hired these days. This level is often referred to as “new grad,” but people with lots of different backgrounds, not just recent university graduates, can use the entry-level software engineering role as their first job in big…",
+    "tag": "Engineering",
+    "time": "4 min read",
+    "accent": "emerald",
+    "published": "Nov 10, 2026",
+    "publishedAt": "2026-11-10T17:08:06.000Z",
+    "url": "https://eng.lyft.com/hiring-junior-engineers-1edc53e0fd5f",
+    "details": []
+  },
+  {
+    "id": 914,
+    "source": "Cloudflare",
+    "title": "Launching the Vite Ecosystem Fund",
+    "summary": "Cloudflare is distributing the first $301,300 of the Vite Ecosystem Fund to open source projects and maintainers. The recipients were chosen by a panel of Vite stack core team members, including maintainers not employed by Cloudflare.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Nov 9, 2026",
+    "publishedAt": "2026-11-09T13:00:00.000Z",
+    "url": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
+    "details": []
+  },
+  {
+    "id": 915,
+    "source": "Cloudflare",
+    "title": "Agents aren’t humans (but they kinda are)",
+    "summary": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Nov 5, 2026",
+    "publishedAt": "2026-11-05T17:03:04.000Z",
+    "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
+    "details": []
+  },
+  {
     "id": 904,
     "source": "Spotify",
     "title": "September 29 Outage Incident Report: What we learnt",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-11-27T14:00:11.000Z",
     "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 905,
@@ -24,7 +103,8 @@
     "published": "Nov 19, 2026",
     "publishedAt": "2026-11-19T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 906,
@@ -37,7 +117,8 @@
     "published": "Nov 19, 2026",
     "publishedAt": "2026-11-19T13:34:19.000Z",
     "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 907,
@@ -50,7 +131,8 @@
     "published": "Nov 18, 2026",
     "publishedAt": "2026-11-18T22:00:00.000Z",
     "url": "https://blog.cloudflare.com/open-clairic/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 908,
@@ -63,7 +145,8 @@
     "published": "Nov 10, 2026",
     "publishedAt": "2026-11-10T20:55:40.000Z",
     "url": "https://eng.lyft.com/beyond-test-cards-a-fake-payment-provider-for-testing-at-scale-c69dddadb115",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 909,
@@ -76,7 +159,8 @@
     "published": "Nov 9, 2026",
     "publishedAt": "2026-11-09T17:01:02.000Z",
     "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 898,
@@ -467,90 +551,6 @@
     "published": "Nov 13, 2026",
     "publishedAt": "2026-11-13T20:20:21.000Z",
     "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 878,
-    "source": "Cloudflare",
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 13, 2026",
-    "publishedAt": "2026-11-13T19:26:07.000Z",
-    "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 879,
-    "source": "Vercel",
-    "title": "Workflow SDK 5: built for production",
-    "summary": "When we first launched Workflow SDK, the goal was simple: write regular async JavaScript, and let the SDK keep it running through crashes, deployments, and long waits.",
-    "tag": "Architecture",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 12, 2026",
-    "publishedAt": "2026-11-12T13:00:00.000Z",
-    "url": "https://vercel.com/blog/workflow-sdk-5",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 868,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T20:24:38.000Z",
-    "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 869,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T20:00:45.000Z",
-    "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 870,
-    "source": "Vercel",
-    "title": "Vercel completes ISO/IEC 42001:2023 certification",
-    "summary": "Vercel has completed its ISO/IEC 42001:2023 certification, meeting the international standard for AI management systems.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T05:00:00.000Z",
-    "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 871,
-    "source": "Cloudflare",
-    "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-    "summary": "Spend Management adds opt-in spending caps for Cloudflare Workers and Durable Objects, and more products soon. Here is how we built the metering pipeline that turns usage into runtime decisions.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 13, 2026",
-    "publishedAt": "2026-11-13T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/spend-management/",
     "details": [],
     "featured": false
   }
