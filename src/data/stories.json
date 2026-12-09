@@ -1,5 +1,84 @@
 [
   {
+    "id": 922,
+    "source": "Cloudflare",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T20:27:24.000Z",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 923,
+    "source": "Slack",
+    "title": "Speck: We moved the agent, not the work",
+    "summary": "At Slack, we now do this work in Slack. A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T18:24:35.000Z",
+    "url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+    "details": []
+  },
+  {
+    "id": 924,
+    "source": "Cloudflare",
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "details": []
+  },
+  {
+    "id": 925,
+    "source": "Cloudflare",
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "details": []
+  },
+  {
+    "id": 926,
+    "source": "Vercel",
+    "title": "The State of Production AI in 2026",
+    "summary": "In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume.",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "cyan",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "details": []
+  },
+  {
+    "id": 927,
+    "source": "Vercel",
+    "title": "Giving new grads tokens to build the future",
+    "summary": "The people who will build the future with AI are still in the classroom.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 8, 2026",
+    "publishedAt": "2026-12-08T21:34:00.000Z",
+    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "details": []
+  },
+  {
     "id": 916,
     "source": "Cloudflare",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-11-20T20:24:38.000Z",
     "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 917,
@@ -24,7 +103,8 @@
     "published": "Nov 20, 2026",
     "publishedAt": "2026-11-20T20:00:45.000Z",
     "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 918,
@@ -37,7 +117,8 @@
     "published": "Nov 20, 2026",
     "publishedAt": "2026-11-20T05:00:00.000Z",
     "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 919,
@@ -50,7 +131,8 @@
     "published": "Nov 13, 2026",
     "publishedAt": "2026-11-13T19:26:07.000Z",
     "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 920,
@@ -63,7 +145,8 @@
     "published": "Nov 13, 2026",
     "publishedAt": "2026-11-13T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/spend-management/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 921,
@@ -76,7 +159,8 @@
     "published": "Nov 12, 2026",
     "publishedAt": "2026-11-12T13:00:00.000Z",
     "url": "https://vercel.com/blog/workflow-sdk-5",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 910,
@@ -467,90 +551,6 @@
     "published": "Nov 16, 2026",
     "publishedAt": "2026-11-16T05:00:00.000Z",
     "url": "https://vercel.com/blog/agent-evals",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 890,
-    "source": "Spotify",
-    "title": "AI Product Management at Spotify: A View From Three Angles",
-    "summary": "Almost every article or podcast about product management and AI refers to \"the AI PM\" as one job. But what...",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 9, 2026",
-    "publishedAt": "2026-11-09T17:53:35.000Z",
-    "url": "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 891,
-    "source": "Cloudflare",
-    "title": "See the agents, set the terms: New visibility and control for personal agents",
-    "summary": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 4, 2026",
-    "publishedAt": "2026-11-04T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 880,
-    "source": "Cloudflare",
-    "title": "Post-quantum cryptography is still safe",
-    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
-    "tag": "Infrastructure",
-    "time": "4 min read",
-    "accent": "amber",
-    "published": "Dec 1, 2026",
-    "publishedAt": "2026-12-01T01:04:14.000Z",
-    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 881,
-    "source": "Cloudflare",
-    "title": "Probing DNS at Cloudflare",
-    "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 882,
-    "source": "Vercel",
-    "title": "Introducing Audited ZDR on AI Gateway",
-    "summary": "AI is now used in every part of a business, and as a result, companies send source code, customer records, and regulated data through inference providers.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T05:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 883,
-    "source": "Cloudflare",
-    "title": "The post-quantum future of web privacy",
-    "summary": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 6, 2026",
-    "publishedAt": "2026-11-06T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/vole-mole/",
     "details": [],
     "featured": false
   }
