@@ -1,5 +1,84 @@
 [
   {
+    "id": 958,
+    "source": "Vercel",
+    "title": "How we make Vercel Flags fast",
+    "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T22:05:00.000Z",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 959,
+    "source": "Netflix",
+    "title": "Isolating, observing and controlling AI agents",
+    "summary": "Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T18:05:53.000Z",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+    "details": []
+  },
+  {
+    "id": 960,
+    "source": "Netflix",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "summary": "At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work…",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "amber",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T18:05:43.000Z",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+    "details": []
+  },
+  {
+    "id": 961,
+    "source": "Netflix",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "summary": "The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the…",
+    "tag": "Architecture",
+    "time": "4 min read",
+    "accent": "emerald",
+    "published": "Dec 7, 2026",
+    "publishedAt": "2026-12-07T17:01:02.000Z",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+    "details": []
+  },
+  {
+    "id": 962,
+    "source": "Cloudflare",
+    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Nov 20, 2026",
+    "publishedAt": "2026-11-20T01:58:29.000Z",
+    "url": "https://blog.cloudflare.com/nginx2root/",
+    "details": []
+  },
+  {
+    "id": 963,
+    "source": "Lyft",
+    "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
+    "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions…",
+    "tag": "Engineering",
+    "time": "4 min read",
+    "accent": "cyan",
+    "published": "Nov 17, 2026",
+    "publishedAt": "2026-11-17T14:27:11.000Z",
+    "url": "https://eng.lyft.com/smooth-cruiser-at-lyft-built-for-safety-and-transparency-b6a461e16f2a",
+    "details": []
+  },
+  {
     "id": 952,
     "source": "Cloudflare",
     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-14T17:16:25.000Z",
     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 953,
@@ -24,7 +103,8 @@
     "published": "Dec 14, 2026",
     "publishedAt": "2026-12-14T15:43:16.000Z",
     "url": "https://eng.lyft.com/meet-the-builder-introducing-the-applied-scientist-role-at-lyft-data-science-75ff9f136024",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 954,
@@ -37,7 +117,8 @@
     "published": "Dec 14, 2026",
     "publishedAt": "2026-12-14T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 955,
@@ -50,7 +131,8 @@
     "published": "Nov 27, 2026",
     "publishedAt": "2026-11-27T14:00:11.000Z",
     "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 956,
@@ -63,7 +145,8 @@
     "published": "Nov 19, 2026",
     "publishedAt": "2026-11-19T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 957,
@@ -76,7 +159,8 @@
     "published": "Nov 19, 2026",
     "publishedAt": "2026-11-19T13:34:19.000Z",
     "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 946,
@@ -467,90 +551,6 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 926,
-    "source": "Vercel",
-    "title": "The State of Production AI in 2026",
-    "summary": "In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume.",
-    "tag": "AI engineering",
-    "time": "4 min read",
-    "accent": "cyan",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 927,
-    "source": "Vercel",
-    "title": "Giving new grads tokens to build the future",
-    "summary": "The people who will build the future with AI are still in the classroom.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 8, 2026",
-    "publishedAt": "2026-12-08T21:34:00.000Z",
-    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 916,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T20:24:38.000Z",
-    "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 917,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T20:00:45.000Z",
-    "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 918,
-    "source": "Vercel",
-    "title": "Vercel completes ISO/IEC 42001:2023 certification",
-    "summary": "Vercel has completed its ISO/IEC 42001:2023 certification, meeting the international standard for AI management systems.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T05:00:00.000Z",
-    "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 919,
-    "source": "Cloudflare",
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 13, 2026",
-    "publishedAt": "2026-11-13T19:26:07.000Z",
-    "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
     "details": [],
     "featured": false
   }
