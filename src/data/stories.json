@@ -1,5 +1,84 @@
 [
   {
+    "id": 976,
+    "source": "Dropbox",
+    "title": "How AI Protected helps creators share their work with an invisible watermark",
+    "summary": "When you use AI Protected on an image, Dropbox saves a new copy with an invisible watermark that gives your work an extra layer of protection when you share it.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 17, 2026",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "url": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 977,
+    "source": "Cloudflare",
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 10, 2026",
+    "publishedAt": "2026-12-10T14:02:57.000Z",
+    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "details": []
+  },
+  {
+    "id": 978,
+    "source": "Cloudflare",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "tag": "Security",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 10, 2026",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "details": []
+  },
+  {
+    "id": 979,
+    "source": "Cloudflare",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement…",
+    "tag": "Infrastructure",
+    "time": "5 min read",
+    "accent": "purple",
+    "published": "Dec 10, 2026",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "details": []
+  },
+  {
+    "id": 980,
+    "source": "Dropbox",
+    "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+    "summary": "Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T20:00:00.000Z",
+    "url": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+    "details": []
+  },
+  {
+    "id": 981,
+    "source": "Cloudflare",
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "details": []
+  },
+  {
     "id": 970,
     "source": "Lyft",
     "title": "The Long Way Back to Industry",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-16T17:17:24.000Z",
     "url": "https://eng.lyft.com/the-long-way-back-to-industry-ac6a1aa221b7",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 971,
@@ -24,7 +103,8 @@
     "published": "Dec 16, 2026",
     "publishedAt": "2026-12-16T08:00:00.000Z",
     "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 972,
@@ -37,7 +117,8 @@
     "published": "Dec 16, 2026",
     "publishedAt": "2026-12-16T03:02:00.000Z",
     "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 973,
@@ -50,7 +131,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T13:00:00.000Z",
     "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 974,
@@ -63,7 +145,8 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T20:27:24.000Z",
     "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 975,
@@ -76,7 +159,8 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T18:24:35.000Z",
     "url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 964,
@@ -467,90 +551,6 @@
     "published": "Nov 25, 2026",
     "publishedAt": "2026-11-25T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/search-for-agents/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 944,
-    "source": "Cloudflare",
-    "title": "Probing DNS at Cloudflare",
-    "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 945,
-    "source": "Vercel",
-    "title": "Kazunari Hanao joins Vercel as Country Manager, Japan",
-    "summary": "Kazunari Hanao has joined Vercel as Country Manager for Japan, based in Tokyo. His appointment is part of our continued investment in the Japanese market, including plans to expand our local team.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T05:00:00.000Z",
-    "url": "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 934,
-    "source": "Netflix",
-    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-    "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 11, 2026",
-    "publishedAt": "2026-12-11T17:01:03.000Z",
-    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 935,
-    "source": "Cloudflare",
-    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 11, 2026",
-    "publishedAt": "2026-12-11T15:59:41.000Z",
-    "url": "https://blog.cloudflare.com/pq-your-domain/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 936,
-    "source": "Cloudflare",
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 11, 2026",
-    "publishedAt": "2026-12-11T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 937,
-    "source": "Cloudflare",
-    "title": "Varlock is joining Cloudflare",
-    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 2, 2026",
-    "publishedAt": "2026-12-02T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
     "details": [],
     "featured": false
   }
