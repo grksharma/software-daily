@@ -1,5 +1,84 @@
 [
   {
+    "id": 982,
+    "source": "Netflix",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 19, 2026",
+    "publishedAt": "2026-12-19T11:16:31.000Z",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 983,
+    "source": "Cloudflare",
+    "title": "Observing BGP during an RPKI outage",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 18, 2026",
+    "publishedAt": "2026-12-18T16:45:08.000Z",
+    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "details": []
+  },
+  {
+    "id": 984,
+    "source": "Netflix",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 11, 2026",
+    "publishedAt": "2026-12-11T17:01:03.000Z",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "details": []
+  },
+  {
+    "id": 985,
+    "source": "Cloudflare",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "tag": "Security",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 11, 2026",
+    "publishedAt": "2026-12-11T15:59:41.000Z",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "details": []
+  },
+  {
+    "id": 986,
+    "source": "Cloudflare",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 11, 2026",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "details": []
+  },
+  {
+    "id": 987,
+    "source": "Cloudflare",
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "details": []
+  },
+  {
     "id": 976,
     "source": "Dropbox",
     "title": "How AI Protected helps creators share their work with an invisible watermark",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-17T17:00:00.000Z",
     "url": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 977,
@@ -24,7 +103,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T14:02:57.000Z",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 978,
@@ -37,7 +117,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 979,
@@ -50,7 +131,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T10:00:00.000Z",
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 980,
@@ -63,7 +145,8 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T20:00:00.000Z",
     "url": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 981,
@@ -76,7 +159,8 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 970,
@@ -467,90 +551,6 @@
     "published": "Nov 18, 2026",
     "publishedAt": "2026-11-18T08:00:00.000Z",
     "url": "https://vercel.com/blog/introducing-vercel-board",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 950,
-    "source": "Vercel",
-    "title": "Introducing Vercel X",
-    "summary": "Today we’re launching Vercel X , a six-week accelerator for AI founders at the idea and pre-seed stages.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "url": "https://vercel.com/blog/vercel-x",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 951,
-    "source": "Netflix",
-    "title": "Engineering AI Discover",
-    "summary": "The challenges and decisions behind AI Discover’s intelligence layer",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 17, 2026",
-    "publishedAt": "2026-11-17T17:01:02.000Z",
-    "url": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 940,
-    "source": "Cloudflare",
-    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T12:13:29.000Z",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 941,
-    "source": "Vercel",
-    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T05:00:00.000Z",
-    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 942,
-    "source": "Vercel",
-    "title": "AI SDK 7.1",
-    "summary": "AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process…",
-    "tag": "AI engineering",
-    "time": "4 min read",
-    "accent": "purple",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "url": "https://vercel.com/blog/ai-sdk-7-1",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 943,
-    "source": "Cloudflare",
-    "title": "Introducing Search for Agents",
-    "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 25, 2026",
-    "publishedAt": "2026-11-25T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/search-for-agents/",
     "details": [],
     "featured": false
   }
