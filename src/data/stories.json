@@ -1,5 +1,84 @@
 [
   {
+    "id": 988,
+    "source": "Cloudflare",
+    "title": "Making sites using Cloudflare easier to find",
+    "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 8, 2026",
+    "publishedAt": "2026-12-08T19:06:08.000Z",
+    "url": "https://blog.cloudflare.com/ai-discovery/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 989,
+    "source": "Cloudflare",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T12:13:29.000Z",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "details": []
+  },
+  {
+    "id": 990,
+    "source": "Vercel",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+    "details": []
+  },
+  {
+    "id": 991,
+    "source": "Vercel",
+    "title": "AI SDK 7.1",
+    "summary": "AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process…",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "purple",
+    "published": "Dec 3, 2026",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "url": "https://vercel.com/blog/ai-sdk-7-1",
+    "details": []
+  },
+  {
+    "id": 992,
+    "source": "Cloudflare",
+    "title": "Varlock is joining Cloudflare",
+    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 2, 2026",
+    "publishedAt": "2026-12-02T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "details": []
+  },
+  {
+    "id": 993,
+    "source": "Cloudflare",
+    "title": "Post-quantum cryptography is still safe",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+    "tag": "Infrastructure",
+    "time": "4 min read",
+    "accent": "purple",
+    "published": "Dec 1, 2026",
+    "publishedAt": "2026-12-01T01:04:14.000Z",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "details": []
+  },
+  {
     "id": 982,
     "source": "Netflix",
     "title": "Generative Recommendation at Netflix with Semantic IDs",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-19T11:16:31.000Z",
     "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 983,
@@ -24,7 +103,8 @@
     "published": "Dec 18, 2026",
     "publishedAt": "2026-12-18T16:45:08.000Z",
     "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 984,
@@ -37,7 +117,8 @@
     "published": "Dec 11, 2026",
     "publishedAt": "2026-12-11T17:01:03.000Z",
     "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 985,
@@ -50,7 +131,8 @@
     "published": "Dec 11, 2026",
     "publishedAt": "2026-12-11T15:59:41.000Z",
     "url": "https://blog.cloudflare.com/pq-your-domain/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 986,
@@ -63,7 +145,8 @@
     "published": "Dec 11, 2026",
     "publishedAt": "2026-12-11T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 987,
@@ -76,7 +159,8 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 976,
@@ -467,90 +551,6 @@
     "published": "Nov 27, 2026",
     "publishedAt": "2026-11-27T14:00:11.000Z",
     "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 956,
-    "source": "Cloudflare",
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 19, 2026",
-    "publishedAt": "2026-11-19T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 957,
-    "source": "Spotify",
-    "title": "When Can You Ship on Offline Evals Alone?",
-    "summary": "TL;DR Teams building AI features want to skip slow A/B tests and decide from offline evals alone. This post...",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 19, 2026",
-    "publishedAt": "2026-11-19T13:34:19.000Z",
-    "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 946,
-    "source": "Vercel",
-    "title": "Vercel日本法人の代表に花尾和成が就任いたしました",
-    "summary": "Vercel日本法人の代表に、 花尾和成 が就任いたしました（東京拠点）。今後、Vercelは花尾とともに国内のチームを拡充し、日本市場への投資をさらに進めていきます。",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T05:00:00.000Z",
-    "url": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 947,
-    "source": "Vercel",
-    "title": "Introducing Audited ZDR on AI Gateway",
-    "summary": "AI is now used in every part of a business, and as a result, companies send source code, customer records, and regulated data through inference providers.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 23, 2026",
-    "publishedAt": "2026-11-23T05:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 948,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-    "summary": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T14:52:10.000Z",
-    "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 949,
-    "source": "Vercel",
-    "title": "Introducing Vercel Board",
-    "summary": "Software development is moving from individual agents completing tasks to teams of agents working on more complex projects.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 18, 2026",
-    "publishedAt": "2026-11-18T08:00:00.000Z",
-    "url": "https://vercel.com/blog/introducing-vercel-board",
     "details": [],
     "featured": false
   }
