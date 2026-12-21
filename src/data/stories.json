@@ -1,5 +1,84 @@
 [
   {
+    "id": 994,
+    "source": "Cloudflare",
+    "title": "Introducing global rate limiting",
+    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/global-rate-limiting/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 995,
+    "source": "Lyft",
+    "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+    "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives.",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T01:27:12.000Z",
+    "url": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709",
+    "details": []
+  },
+  {
+    "id": 996,
+    "source": "Lyft",
+    "title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+    "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T01:26:00.000Z",
+    "url": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57",
+    "details": []
+  },
+  {
+    "id": 997,
+    "source": "Lyft",
+    "title": "Inside Lyft’s Driver team: data science where time and place are everything",
+    "summary": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything.",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T01:24:26.000Z",
+    "url": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9",
+    "details": []
+  },
+  {
+    "id": 998,
+    "source": "Lyft",
+    "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+    "summary": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T01:18:59.000Z",
+    "url": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6",
+    "details": []
+  },
+  {
+    "id": 999,
+    "source": "Lyft",
+    "title": "How Lyft turns sparse data into accurate pricing for every ride",
+    "summary": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.”",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T01:00:19.000Z",
+    "url": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a",
+    "details": []
+  },
+  {
     "id": 988,
     "source": "Cloudflare",
     "title": "Making sites using Cloudflare easier to find",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-08T19:06:08.000Z",
     "url": "https://blog.cloudflare.com/ai-discovery/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 989,
@@ -24,7 +103,8 @@
     "published": "Dec 3, 2026",
     "publishedAt": "2026-12-03T12:13:29.000Z",
     "url": "https://blog.cloudflare.com/project-quantum-leap/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 990,
@@ -37,7 +117,8 @@
     "published": "Dec 3, 2026",
     "publishedAt": "2026-12-03T05:00:00.000Z",
     "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 991,
@@ -50,7 +131,8 @@
     "published": "Dec 3, 2026",
     "publishedAt": "2026-12-03T00:00:00.000Z",
     "url": "https://vercel.com/blog/ai-sdk-7-1",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 992,
@@ -63,7 +145,8 @@
     "published": "Dec 2, 2026",
     "publishedAt": "2026-12-02T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 993,
@@ -76,7 +159,8 @@
     "published": "Dec 1, 2026",
     "publishedAt": "2026-12-01T01:04:14.000Z",
     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 982,
@@ -467,90 +551,6 @@
     "published": "Dec 7, 2026",
     "publishedAt": "2026-12-07T17:01:02.000Z",
     "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 962,
-    "source": "Cloudflare",
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T01:58:29.000Z",
-    "url": "https://blog.cloudflare.com/nginx2root/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 963,
-    "source": "Lyft",
-    "title": "Smooth Cruiser at Lyft: Built for Safety and Transparency",
-    "summary": "At Lyft, we want to ensure everyone on the Lyft platform is supported by smart, fair tools to improve their experience. This is the guiding principle behind Smooth Cruiser, our feature that provides Drivers with insights into their driving behavior. For a tool like this to truly help Drivers make informed decisions…",
-    "tag": "Engineering",
-    "time": "4 min read",
-    "accent": "cyan",
-    "published": "Nov 17, 2026",
-    "publishedAt": "2026-11-17T14:27:11.000Z",
-    "url": "https://eng.lyft.com/smooth-cruiser-at-lyft-built-for-safety-and-transparency-b6a461e16f2a",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 952,
-    "source": "Cloudflare",
-    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-    "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 14, 2026",
-    "publishedAt": "2026-12-14T17:16:25.000Z",
-    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 953,
-    "source": "Lyft",
-    "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
-    "summary": "If you’ve read our earlier post on interviewing with Lyft Data Science , you know scientists at Lyft have traditionally fallen into two archetypes: Decisions and Algorithms. Today we’re excited to introduce a third member of the family: the Applied Scientist ! This post covers what the role is, how it differs from…",
-    "tag": "Engineering",
-    "time": "4 min read",
-    "accent": "emerald",
-    "published": "Dec 14, 2026",
-    "publishedAt": "2026-12-14T15:43:16.000Z",
-    "url": "https://eng.lyft.com/meet-the-builder-introducing-the-applied-scientist-role-at-lyft-data-science-75ff9f136024",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 954,
-    "source": "Cloudflare",
-    "title": "Programmable Flow Protection is now generally available",
-    "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 14, 2026",
-    "publishedAt": "2026-12-14T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 955,
-    "source": "Spotify",
-    "title": "September 29 Outage Incident Report: What we learnt",
-    "summary": "On September 29, Spotify experienced an outage that disrupted users’ access to the platform. This outage was...",
-    "tag": "Engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Nov 27, 2026",
-    "publishedAt": "2026-11-27T14:00:11.000Z",
-    "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
     "details": [],
     "featured": false
   }
