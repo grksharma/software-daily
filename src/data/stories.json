@@ -1,5 +1,84 @@
 [
   {
+    "id": 1000,
+    "source": "Lyft",
+    "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+    "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one.",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T07:40:38.000Z",
+    "url": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1001,
+    "source": "Lyft",
+    "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+    "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T07:38:42.000Z",
+    "url": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8",
+    "details": []
+  },
+  {
+    "id": 1002,
+    "source": "Lyft",
+    "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+    "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on.",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T07:36:58.000Z",
+    "url": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422",
+    "details": []
+  },
+  {
+    "id": 1003,
+    "source": "Lyft",
+    "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+    "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app.",
+    "tag": "Engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T07:31:47.000Z",
+    "url": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224",
+    "details": []
+  },
+  {
+    "id": 1004,
+    "source": "Netflix",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 21, 2026",
+    "publishedAt": "2026-12-21T18:20:37.000Z",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
+    "details": []
+  },
+  {
+    "id": 1005,
+    "source": "Cloudflare",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 14, 2026",
+    "publishedAt": "2026-12-14T17:16:25.000Z",
+    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "details": []
+  },
+  {
     "id": 994,
     "source": "Cloudflare",
     "title": "Introducing global rate limiting",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-21T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/global-rate-limiting/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 995,
@@ -24,7 +103,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:27:12.000Z",
     "url": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 996,
@@ -37,7 +117,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:26:00.000Z",
     "url": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 997,
@@ -50,7 +131,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:24:26.000Z",
     "url": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 998,
@@ -63,7 +145,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:18:59.000Z",
     "url": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 999,
@@ -76,7 +159,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:00:19.000Z",
     "url": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 988,
@@ -467,90 +551,6 @@
     "published": "Dec 9, 2026",
     "publishedAt": "2026-12-09T05:00:00.000Z",
     "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 968,
-    "source": "Vercel",
-    "title": "Giving new grads tokens to build the future",
-    "summary": "The people who will build the future with AI are still in the classroom.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 8, 2026",
-    "publishedAt": "2026-12-08T21:34:00.000Z",
-    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 969,
-    "source": "Cloudflare",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Nov 20, 2026",
-    "publishedAt": "2026-11-20T20:24:38.000Z",
-    "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 958,
-    "source": "Vercel",
-    "title": "How we make Vercel Flags fast",
-    "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 15, 2026",
-    "publishedAt": "2026-12-15T22:05:00.000Z",
-    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 959,
-    "source": "Netflix",
-    "title": "Isolating, observing and controlling AI agents",
-    "summary": "Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 15, 2026",
-    "publishedAt": "2026-12-15T18:05:53.000Z",
-    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 960,
-    "source": "Netflix",
-    "title": "How Netflix Sees Inside GenAI Requests",
-    "summary": "At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work…",
-    "tag": "AI engineering",
-    "time": "4 min read",
-    "accent": "amber",
-    "published": "Dec 15, 2026",
-    "publishedAt": "2026-12-15T18:05:43.000Z",
-    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 961,
-    "source": "Netflix",
-    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-    "summary": "The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the…",
-    "tag": "Architecture",
-    "time": "4 min read",
-    "accent": "emerald",
-    "published": "Dec 7, 2026",
-    "publishedAt": "2026-12-07T17:01:02.000Z",
-    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
     "details": [],
     "featured": false
   }
