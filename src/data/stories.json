@@ -1,5 +1,84 @@
 [
   {
+    "id": 1006,
+    "source": "Cloudflare",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "cyan",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T20:50:57.000Z",
+    "url": "https://blog.cloudflare.com/autonomous-waf/",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1007,
+    "source": "Cloudflare",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T18:28:16.000Z",
+    "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "details": []
+  },
+  {
+    "id": 1008,
+    "source": "Cloudflare",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T17:10:18.000Z",
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "details": []
+  },
+  {
+    "id": 1009,
+    "source": "Vercel",
+    "title": "How we make Vercel Flags fast",
+    "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T22:05:00.000Z",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+    "details": []
+  },
+  {
+    "id": 1010,
+    "source": "Netflix",
+    "title": "Isolating, observing and controlling AI agents",
+    "summary": "Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T18:05:53.000Z",
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+    "details": []
+  },
+  {
+    "id": 1011,
+    "source": "Netflix",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "summary": "At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work…",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "emerald",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T18:05:43.000Z",
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+    "details": []
+  },
+  {
     "id": 1000,
     "source": "Lyft",
     "title": "When simple beats optimal: how Lyft designs its airport marketplace",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-22T07:40:38.000Z",
     "url": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 1001,
@@ -24,7 +103,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:38:42.000Z",
     "url": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1002,
@@ -37,7 +117,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:36:58.000Z",
     "url": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1003,
@@ -50,7 +131,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:31:47.000Z",
     "url": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1004,
@@ -63,7 +145,8 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T18:20:37.000Z",
     "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1005,
@@ -76,7 +159,8 @@
     "published": "Dec 14, 2026",
     "publishedAt": "2026-12-14T17:16:25.000Z",
     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 994,
@@ -467,90 +551,6 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T13:00:00.000Z",
     "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 974,
-    "source": "Cloudflare",
-    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T20:27:24.000Z",
-    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 975,
-    "source": "Slack",
-    "title": "Speck: We moved the agent, not the work",
-    "summary": "At Slack, we now do this work in Slack. A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T18:24:35.000Z",
-    "url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 964,
-    "source": "Cloudflare",
-    "title": "A year in milliseconds: 2026 Radar Year in Review",
-    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T14:01:07.000Z",
-    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 965,
-    "source": "Cloudflare",
-    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 966,
-    "source": "Cloudflare",
-    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 967,
-    "source": "Vercel",
-    "title": "The State of Production AI in 2026",
-    "summary": "In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume.",
-    "tag": "AI engineering",
-    "time": "4 min read",
-    "accent": "cyan",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
     "details": [],
     "featured": false
   }
