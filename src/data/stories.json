@@ -1,5 +1,84 @@
 [
   {
+    "id": 1012,
+    "source": "Lyft",
+    "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+    "summary": "Data scientist DJ Rich explains what it takes to model cause and effect when every rider and driver affects everyone else.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 24, 2026",
+    "publishedAt": "2026-12-24T09:30:52.000Z",
+    "url": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1013,
+    "source": "Cloudflare",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 23, 2026",
+    "publishedAt": "2026-12-23T20:11:04.000Z",
+    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "details": []
+  },
+  {
+    "id": 1014,
+    "source": "Dropbox",
+    "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+    "summary": "How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 23, 2026",
+    "publishedAt": "2026-12-23T16:00:00.000Z",
+    "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+    "details": []
+  },
+  {
+    "id": 1015,
+    "source": "Vercel",
+    "title": "How we built Vercel Racing Club",
+    "summary": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.",
+    "tag": "Frontend",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 23, 2026",
+    "publishedAt": "2026-12-23T14:47:31.424Z",
+    "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+    "details": []
+  },
+  {
+    "id": 1016,
+    "source": "Cloudflare",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T14:01:07.000Z",
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "details": []
+  },
+  {
+    "id": 1017,
+    "source": "Cloudflare",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "details": []
+  },
+  {
     "id": 1006,
     "source": "Cloudflare",
     "title": "Introducing Autonomous WAF: The attack is in the pattern",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-22T20:50:57.000Z",
     "url": "https://blog.cloudflare.com/autonomous-waf/",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 1007,
@@ -24,7 +103,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T18:28:16.000Z",
     "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1008,
@@ -37,7 +117,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T17:10:18.000Z",
     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1009,
@@ -50,7 +131,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T22:05:00.000Z",
     "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1010,
@@ -63,7 +145,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T18:05:53.000Z",
     "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1011,
@@ -76,7 +159,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T18:05:43.000Z",
     "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1000,
@@ -467,90 +551,6 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T10:00:00.000Z",
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 980,
-    "source": "Dropbox",
-    "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
-    "summary": "Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T20:00:00.000Z",
-    "url": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 981,
-    "source": "Cloudflare",
-    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 970,
-    "source": "Lyft",
-    "title": "The Long Way Back to Industry",
-    "summary": "Most career stories move in one direction. Someone finishes school, enters the workforce, and discovers what the “real world” is like. Mine took a longer route, following Joseph Campbell’s hero’s journey : leaving the ordinary world, crossing into the unknown, enduring six years of trials disguised as graduate…",
-    "tag": "Engineering",
-    "time": "4 min read",
-    "accent": "cyan",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T17:17:24.000Z",
-    "url": "https://eng.lyft.com/the-long-way-back-to-industry-ac6a1aa221b7",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 971,
-    "source": "Vercel",
-    "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
-    "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T08:00:00.000Z",
-    "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 972,
-    "source": "Vercel",
-    "title": "Patching the Linux kernel for 99% faster build cache initialization",
-    "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI are measured in milliseconds .",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T03:02:00.000Z",
-    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 973,
-    "source": "Vercel",
-    "title": "Making the web agent-native with WebMCP",
-    "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which…",
-    "tag": "AI engineering",
-    "time": "5 min read",
-    "accent": "amber",
-    "published": "Dec 15, 2026",
-    "publishedAt": "2026-12-15T13:00:00.000Z",
-    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
     "details": [],
     "featured": false
   }
