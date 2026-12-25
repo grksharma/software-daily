@@ -1,5 +1,84 @@
 [
   {
+    "id": 1018,
+    "source": "Vercel",
+    "title": "Nitro v3 on Vercel",
+    "summary": "Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms.",
+    "tag": "DevOps",
+    "time": "5 min read",
+    "accent": "cyan",
+    "published": "Dec 24, 2026",
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1019,
+    "source": "Vercel",
+    "title": "Building vgpu, a WebGPU library designed by and for agents",
+    "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 24, 2026",
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+    "details": []
+  },
+  {
+    "id": 1020,
+    "source": "Cloudflare",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "details": []
+  },
+  {
+    "id": 1021,
+    "source": "Vercel",
+    "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+    "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+    "details": []
+  },
+  {
+    "id": 1022,
+    "source": "Vercel",
+    "title": "Patching the Linux kernel for 99% faster build cache initialization",
+    "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI are measured in milliseconds .",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T03:02:00.000Z",
+    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+    "details": []
+  },
+  {
+    "id": 1023,
+    "source": "Vercel",
+    "title": "Making the web agent-native with WebMCP",
+    "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which…",
+    "tag": "AI engineering",
+    "time": "5 min read",
+    "accent": "cyan",
+    "published": "Dec 15, 2026",
+    "publishedAt": "2026-12-15T13:00:00.000Z",
+    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+    "details": []
+  },
+  {
     "id": 1012,
     "source": "Lyft",
     "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-24T09:30:52.000Z",
     "url": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 1013,
@@ -24,7 +103,8 @@
     "published": "Dec 23, 2026",
     "publishedAt": "2026-12-23T20:11:04.000Z",
     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1014,
@@ -37,7 +117,8 @@
     "published": "Dec 23, 2026",
     "publishedAt": "2026-12-23T16:00:00.000Z",
     "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1015,
@@ -50,7 +131,8 @@
     "published": "Dec 23, 2026",
     "publishedAt": "2026-12-23T14:47:31.424Z",
     "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1016,
@@ -63,7 +145,8 @@
     "published": "Dec 16, 2026",
     "publishedAt": "2026-12-16T14:01:07.000Z",
     "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1017,
@@ -76,7 +159,8 @@
     "published": "Dec 16, 2026",
     "publishedAt": "2026-12-16T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1006,
@@ -467,90 +551,6 @@
     "published": "Dec 11, 2026",
     "publishedAt": "2026-12-11T15:59:41.000Z",
     "url": "https://blog.cloudflare.com/pq-your-domain/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 986,
-    "source": "Cloudflare",
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 11, 2026",
-    "publishedAt": "2026-12-11T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 987,
-    "source": "Cloudflare",
-    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 9, 2026",
-    "publishedAt": "2026-12-09T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 976,
-    "source": "Dropbox",
-    "title": "How AI Protected helps creators share their work with an invisible watermark",
-    "summary": "When you use AI Protected on an image, Dropbox saves a new copy with an invisible watermark that gives your work an extra layer of protection when you share it.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 17, 2026",
-    "publishedAt": "2026-12-17T17:00:00.000Z",
-    "url": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 977,
-    "source": "Cloudflare",
-    "title": "What we learned from scaling Git to 40 million repos in 3 months",
-    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
-    "tag": "Architecture",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 10, 2026",
-    "publishedAt": "2026-12-10T14:02:57.000Z",
-    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 978,
-    "source": "Cloudflare",
-    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-    "tag": "Security",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 10, 2026",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 979,
-    "source": "Cloudflare",
-    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-    "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement…",
-    "tag": "Infrastructure",
-    "time": "5 min read",
-    "accent": "purple",
-    "published": "Dec 10, 2026",
-    "publishedAt": "2026-12-10T10:00:00.000Z",
-    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "details": [],
     "featured": false
   }
