@@ -1,5 +1,84 @@
 [
   {
+    "id": 1030,
+    "source": "Netflix",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi",
+    "tag": "Architecture",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 19, 2026",
+    "publishedAt": "2026-12-19T11:16:31.000Z",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1031,
+    "source": "Cloudflare",
+    "title": "Observing BGP during an RPKI outage",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 18, 2026",
+    "publishedAt": "2026-12-18T16:45:08.000Z",
+    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "details": []
+  },
+  {
+    "id": 1032,
+    "source": "Netflix",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 11, 2026",
+    "publishedAt": "2026-12-11T17:01:03.000Z",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "details": []
+  },
+  {
+    "id": 1033,
+    "source": "Cloudflare",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "tag": "Security",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 11, 2026",
+    "publishedAt": "2026-12-11T15:59:41.000Z",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "details": []
+  },
+  {
+    "id": 1034,
+    "source": "Cloudflare",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T20:27:24.000Z",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "details": []
+  },
+  {
+    "id": 1035,
+    "source": "Dropbox",
+    "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+    "summary": "Nova gives teams a standardized way to automate defined, repeatable software delivery tasks like testing, debugging, and code review inside our workflows.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 9, 2026",
+    "publishedAt": "2026-12-09T20:00:00.000Z",
+    "url": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+    "details": []
+  },
+  {
     "id": 1024,
     "source": "Dropbox",
     "title": "How AI Protected helps creators share their work with an invisible watermark",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-17T17:00:00.000Z",
     "url": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 1025,
@@ -24,7 +103,8 @@
     "published": "Dec 14, 2026",
     "publishedAt": "2026-12-14T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1026,
@@ -37,7 +117,8 @@
     "published": "Dec 11, 2026",
     "publishedAt": "2026-12-11T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1027,
@@ -50,7 +131,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T14:02:57.000Z",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1028,
@@ -63,7 +145,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T14:00:00.000Z",
     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1029,
@@ -76,7 +159,8 @@
     "published": "Dec 10, 2026",
     "publishedAt": "2026-12-10T10:00:00.000Z",
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1018,
@@ -467,90 +551,6 @@
     "published": "Dec 21, 2026",
     "publishedAt": "2026-12-21T01:24:26.000Z",
     "url": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 998,
-    "source": "Lyft",
-    "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
-    "summary": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 21, 2026",
-    "publishedAt": "2026-12-21T01:18:59.000Z",
-    "url": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 999,
-    "source": "Lyft",
-    "title": "How Lyft turns sparse data into accurate pricing for every ride",
-    "summary": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.”",
-    "tag": "Engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 21, 2026",
-    "publishedAt": "2026-12-21T01:00:19.000Z",
-    "url": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 988,
-    "source": "Cloudflare",
-    "title": "Making sites using Cloudflare easier to find",
-    "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-    "tag": "Infrastructure",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 8, 2026",
-    "publishedAt": "2026-12-08T19:06:08.000Z",
-    "url": "https://blog.cloudflare.com/ai-discovery/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 989,
-    "source": "Cloudflare",
-    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T12:13:29.000Z",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 990,
-    "source": "Vercel",
-    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.",
-    "tag": "DevOps",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T05:00:00.000Z",
-    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 991,
-    "source": "Vercel",
-    "title": "AI SDK 7.1",
-    "summary": "AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process…",
-    "tag": "AI engineering",
-    "time": "4 min read",
-    "accent": "purple",
-    "published": "Dec 3, 2026",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "url": "https://vercel.com/blog/ai-sdk-7-1",
     "details": [],
     "featured": false
   }
