@@ -1,5 +1,84 @@
 [
   {
+    "id": 1054,
+    "source": "Vercel",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "summary": "On December 30, ODNI, ONCD, NSA, CISA, and NIST published a follow-up statement to their December 2 guidance. The threat assessment hasn't changed, but the agencies now identify two priorities:",
+    "tag": "DevOps",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 30, 2026",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+    "details": [],
+    "featured": true
+  },
+  {
+    "id": 1055,
+    "source": "Cloudflare",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+    "tag": "AI engineering",
+    "time": "4 min read",
+    "accent": "emerald",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T20:50:57.000Z",
+    "url": "https://blog.cloudflare.com/autonomous-waf/",
+    "details": []
+  },
+  {
+    "id": 1056,
+    "source": "Cloudflare",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "cyan",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T18:28:16.000Z",
+    "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "details": []
+  },
+  {
+    "id": 1057,
+    "source": "Cloudflare",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "tag": "AI engineering",
+    "time": "3 min read",
+    "accent": "purple",
+    "published": "Dec 22, 2026",
+    "publishedAt": "2026-12-22T17:10:18.000Z",
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "details": []
+  },
+  {
+    "id": 1058,
+    "source": "Cloudflare",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "amber",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T14:01:07.000Z",
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "details": []
+  },
+  {
+    "id": 1059,
+    "source": "Cloudflare",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "tag": "Infrastructure",
+    "time": "3 min read",
+    "accent": "emerald",
+    "published": "Dec 16, 2026",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "details": []
+  },
+  {
     "id": 1048,
     "source": "Lyft",
     "title": "Simple or optimal? Trade-offs in running Lyft’s airport marketplace (aired Oct 31, 2023)",
@@ -11,7 +90,7 @@
     "publishedAt": "2026-12-22T07:40:38.000Z",
     "url": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb",
     "details": [],
-    "featured": true
+    "featured": false
   },
   {
     "id": 1049,
@@ -24,7 +103,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:38:42.000Z",
     "url": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1050,
@@ -37,7 +117,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:36:58.000Z",
     "url": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1051,
@@ -50,7 +131,8 @@
     "published": "Dec 22, 2026",
     "publishedAt": "2026-12-22T07:31:47.000Z",
     "url": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1052,
@@ -63,7 +145,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T18:05:53.000Z",
     "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1053,
@@ -76,7 +159,8 @@
     "published": "Dec 15, 2026",
     "publishedAt": "2026-12-15T18:05:43.000Z",
     "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
-    "details": []
+    "details": [],
+    "featured": false
   },
   {
     "id": 1042,
@@ -467,90 +551,6 @@
     "published": "Dec 16, 2026",
     "publishedAt": "2026-12-16T08:00:00.000Z",
     "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1022,
-    "source": "Vercel",
-    "title": "Patching the Linux kernel for 99% faster build cache initialization",
-    "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI are measured in milliseconds .",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 16, 2026",
-    "publishedAt": "2026-12-16T03:02:00.000Z",
-    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1023,
-    "source": "Vercel",
-    "title": "Making the web agent-native with WebMCP",
-    "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which…",
-    "tag": "AI engineering",
-    "time": "5 min read",
-    "accent": "cyan",
-    "published": "Dec 15, 2026",
-    "publishedAt": "2026-12-15T13:00:00.000Z",
-    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1012,
-    "source": "Lyft",
-    "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
-    "summary": "Data scientist DJ Rich explains what it takes to model cause and effect when every rider and driver affects everyone else.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "amber",
-    "published": "Dec 24, 2026",
-    "publishedAt": "2026-12-24T09:30:52.000Z",
-    "url": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1013,
-    "source": "Cloudflare",
-    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-    "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-    "tag": "Architecture",
-    "time": "3 min read",
-    "accent": "emerald",
-    "published": "Dec 23, 2026",
-    "publishedAt": "2026-12-23T20:11:04.000Z",
-    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1014,
-    "source": "Dropbox",
-    "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
-    "summary": "How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.",
-    "tag": "AI engineering",
-    "time": "3 min read",
-    "accent": "purple",
-    "published": "Dec 23, 2026",
-    "publishedAt": "2026-12-23T16:00:00.000Z",
-    "url": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
-    "details": [],
-    "featured": false
-  },
-  {
-    "id": 1015,
-    "source": "Vercel",
-    "title": "How we built Vercel Racing Club",
-    "summary": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.",
-    "tag": "Frontend",
-    "time": "3 min read",
-    "accent": "cyan",
-    "published": "Dec 23, 2026",
-    "publishedAt": "2026-12-23T14:47:31.424Z",
-    "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
     "details": [],
     "featured": false
   }
